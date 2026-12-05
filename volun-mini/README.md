@@ -1,4 +1,4 @@
-# VolunTrack Mini
+# VolunTrack
 
 Tanpa database. Data disimpan di session PHP.
 
